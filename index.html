@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+            rel="stylesheet">
+        <script type="module"
+            src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+        <script nomodule
+            src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+        <link rel="stylesheet" href="style.css">
+        <title>New Task</title>
+    </head>
+    <body>
+        <main>
+            <section class="container">
+                <div class="header">
+                    <h1>Add New Task</h1>
+                </div>
+                <div class="task-name">
+                    <label for="taskName">Task name</label>
+                    <input type="text" id="taskName">
+                </div>
+                <div class="task-attributes">
+                    <ul>
+                        <li>
+                            <ion-icon class="icon"
+                                name="time-outline"></ion-icon>
+                            <div class="levels">
+                                <p class="level selected-level">Low</p>
+                                <p class="level">Meduim</p>
+                                <p class="level">High</p>
+                            </div>
+                        </li>
+                        <li>
+                            <ion-icon class="icon"
+                                name="calendar-outline"></ion-icon>
+                            <p class="list-text">July 18, 2025</p>
+                        </li>
+                        <li>
+                            <ion-icon class="icon"
+                                name="apps-outline"></ion-icon>
+                            <p class="list-text">In Progress</p>
+                            <ion-icon class="dArr-icon icon"
+                                name="chevron-down-outline"></ion-icon>
+                        </li>
+                        <li>
+                            <ion-icon class="icon"
+                                name="person-outline"></ion-icon>
+                            <img src="uifaces-human-image.jpg" class="user-img"
+                                alt="selected-user">
+                            <ion-icon class="dArr-icon icon"
+                                name="chevron-down-outline"></ion-icon>
+                        </li>
+                    </ul>
+                </div>
+                <div class="sub-task">
+                    <a class="subtask-link link" href="#">Sub-task</a>
+                    <a class="comments-link link" href="#">Comments &
+                        Description</a>
+                </div>
+                <div class="textbox">
+                    <p class="text"><span>&commat;jason</span> let me know if we
+                        can add animations to the landing page</p>
+                    <div class="upload">
+                        <div class="document">
+                            <ion-icon class="document-icon icon"  name="document-outline"></ion-icon>
+                            <p class="document-text">Landing Page Copy</p>
+                            <ion-icon class="close-icon" name="close-outline"></ion-icon>
+                        </div>
+                        <div class="upload-icon">
+                            <ion-icon class="attach-icon" name="attach-outline"></ion-icon>
+                        </div>
+                    </div>
+                </div>
+                <div class="submit-task">
+                    <a href="#" class="cancel">Cancel</a>
+                    <a href="#" class="save-task">Save Task</a>
+                </div>
+            </section>
+        </main>
+    </body>
+</html>
